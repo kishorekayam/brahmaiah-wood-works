@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --wood-dark: #2c1503;
+  --wood-deep: #3d1f00;
+  --wood-mid: #6b3a1f;
+  --wood-warm: #8b4513;
+  --wood-light: #c68642;
+  --wood-pale: #d4a574;
+  --gold: #c9a84c;
+  --gold-light: #e8c97a;
+  --cream: #faf6f0;
+  --cream-dark: #f0e8d8;
+  --text-dark: #1a0d00;
+  --text-mid: #4a2c0a;
+  --white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--wood-warm);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--wood-mid);
+}
