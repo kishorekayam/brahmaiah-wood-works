@@ -28,7 +28,7 @@ export default function Contact() {
           {/* Info */}
           <div className="contact__info">
             <div className="contact__info-block">
-              <span className="contact__info-icon">📍</span>
+              <span className="contact__info-icon">📌</span>
               <div>
                 <h4>Visit Our Workshop</h4>
                 <p>7-41, Janardhan Colony</p>
@@ -48,7 +48,7 @@ export default function Contact() {
             </div>
 
             <div className="contact__info-block">
-              <span className="contact__info-icon">🗺️</span>
+              <span className="contact__info-icon">🌏</span>
               <div>
                 <h4>Find Us</h4>
                 <a
@@ -88,7 +88,7 @@ export default function Contact() {
                 name="name"
                 value={form.name}
                 onChange={handle}
-                placeholder="e.g. Ravi Kumar"
+                placeholder="e.g. Kishore Kayam"
                 required
               />
             </div>

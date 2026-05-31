@@ -5,47 +5,47 @@ const categories = ['All', 'Furniture', 'Interiors', 'Doors & Windows', 'Pooja U
 
 const images = [
   {
-    url: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1647180036068-eefe182fadb7?q=80&w=1031&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     title: 'Living Room Sofa Set',
     category: 'Furniture',
   },
   {
-    url: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1631048499455-4f9e26f23b9f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     title: 'Bedroom Interior Design',
     category: 'Interiors',
   },
   {
-    url: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1718894071402-fb944e2a1849?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     title: 'Wooden Bedroom Set',
     category: 'Furniture',
   },
   {
-    url: 'https://images.unsplash.com/photo-1594398901394-4e34939a4fd0?w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1722605090433-41d1183a792d?q=80&w=1030&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     title: 'Modular Kitchen Cabinets',
     category: 'Interiors',
   },
   {
-    url: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1560184897-0e5d96d86acd?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     title: 'Classic Dining Table',
     category: 'Furniture',
   },
   {
-    url: 'https://images.unsplash.com/photo-1558997519-83ea9252eef8?w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1706734463726-0ed0e7de3e4e?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     title: 'Wooden Wardrobe',
     category: 'Furniture',
   },
   {
-    url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1772797583328-f83bc3f94f80?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDF8fHJvb20lMjB3b29kZW4lMjBpbnRlcmlvcnxlbnwwfHwwfHx8MA%3D%3D',
     title: 'Living Room Interior',
     category: 'Interiors',
   },
   {
-    url: 'https://images.unsplash.com/photo-1565182999561-18d7dc61c393?w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1748721639142-187c4ad3f8fd?q=80&w=926&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     title: 'Pooja Mandap Unit',
     category: 'Pooja Units',
   },
   {
-    url: 'https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1644761749118-1cefa9f78860?q=80&w=876&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     title: 'Carved Wooden Door',
     category: 'Doors & Windows',
   },

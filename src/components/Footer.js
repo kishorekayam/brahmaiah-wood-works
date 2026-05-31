@@ -66,7 +66,7 @@ export default function Footer() {
             <h4 className="footer__col-title">Contact Us</h4>
             <div className="footer__contact-items">
               <div className="footer__contact-item">
-                <span>📍</span>
+                <span>📌</span>
                 <address className="footer__address">
                   7-41, Janardhan Colony<br />
                   Near Sai Sree High School<br />
@@ -79,11 +79,11 @@ export default function Footer() {
                 <a href="tel:+916305416407" className="footer__contact-link">+91 6305416407</a>
               </div>
               <div className="footer__contact-item">
-                <span>🕐</span>
+                <span>⏱️</span>
                 <span className="footer__hours">Mon – Sat: 9:00 AM – 7:00 PM</span>
               </div>
               <div className="footer__contact-item">
-                <span>🗺️</span>
+                <span>🌏</span>
                 <a
                   href="https://maps.app.goo.gl/c3u2j3EtMuMDThPm7"
                   target="_blank"
